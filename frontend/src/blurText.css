@@ -1,0 +1,9 @@
+.blur-text {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.blur-text:hover {
+  filter: none !important;
+}
